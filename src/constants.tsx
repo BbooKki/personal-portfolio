@@ -45,7 +45,7 @@ export const CV_COPILOT_DEMO = {
   title: "CV Copilot",
   demoNumber: "02",
   stack: ["React", "TypeScript", "Gemma", "WebGPU", "Supabase"],
-  link: "https://cv-copilot-lovat.vercel.app",
+  link: "https://cv-copilot-gamma.vercel.app",
   source: "https://github.com/BbooKki/cv-copilot",
   image: "/cv-copilot.png",
 } as const;
