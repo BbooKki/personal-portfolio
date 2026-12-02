@@ -12,7 +12,8 @@ export const translations = {
       title: "Web, mobile and AI products for real users.",
       subtitle: "Hi, I'm Dylan Islom, a frontend engineer for web and mobile. I build public healthcare apps and admin systems, connect BLE devices, and work with agentic AI tools.",
       ctaProjects: "View Projects",
-      ctaCv: "Download CV"
+      ctaCv: "Download CV",
+      ctaPortfolio: "Download Portfolio"
     },
     about: {
       title: "Professional Summary",
@@ -45,7 +46,7 @@ export const translations = {
       cvCopilot: {
         category: "AI / Developer Tools",
         description: "A privacy-conscious CV editor that compares real experience with a target role, proposes reviewable improvements, and exports polished PDFs.",
-        impact: "Suggestions stay reviewable and reversible. Includes local Gemma inference, job-page extraction, print-ready templates and optional cloud saving with Supabase.",
+        impact: "Suggestions stay reviewable and reversible. An Experience Bank uses hybrid RAG (BM25 + on-device embeddings) to find relevant facts for each job: recall@5 0.96 on 9 labeled postings, and 0.83 vs 0.25 keyword-only on Korean postings.",
         visit: "Try Demo 02",
         source: "View Source"
       }
@@ -105,7 +106,8 @@ export const translations = {
       title: "실제 사용자를 위한 웹·앱·AI 서비스를 만듭니다.",
       subtitle: "안녕하세요, 딜란(Islom)입니다. 웹·앱 프론트엔드 개발자로 공공 헬스케어 앱과 관리자 시스템을 만들고, BLE 기기 연동과 에이전틱 AI 도구를 다룹니다.",
       ctaProjects: "프로젝트 보기",
-      ctaCv: "이력서 다운로드"
+      ctaCv: "이력서 다운로드",
+      ctaPortfolio: "포트폴리오 다운로드"
     },
     about: {
       title: "소개",
@@ -138,7 +140,7 @@ export const translations = {
       cvCopilot: {
         category: "AI / 개발자 도구",
         description: "실제 경력을 목표 직무와 비교해 검토 가능한 개선안을 제안하고, PDF로 내보내는 개인정보 보호 중심 이력서 편집기입니다.",
-        impact: "제안은 검토하고 되돌릴 수 있습니다. 로컬 Gemma 추론, 채용 공고 추출, 인쇄용 템플릿, Supabase 기반 선택적 클라우드 저장을 포함합니다.",
+        impact: "제안은 검토하고 되돌릴 수 있습니다. 경험 뱅크는 하이브리드 RAG(BM25 + 온디바이스 임베딩)로 공고마다 관련 경력을 찾습니다. 라벨링한 공고 9건 기준 recall@5 0.96, 한국어 공고는 키워드 검색 0.25 대비 0.83입니다.",
         visit: "데모 02 체험",
         source: "소스 보기"
       }

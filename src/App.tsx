@@ -22,6 +22,8 @@ export default function App() {
   const t = translations[lang];
   const cvDownloadHref = `${import.meta.env.BASE_URL}${lang === "en" ? "cv-en.pdf" : "cv-ko.pdf"}`;
   const cvDownloadName = lang === "en" ? "Dylan-Islom-CV-English.pdf" : "Dylan-Islom-CV-Korean.pdf";
+  const portfolioDownloadHref = `${import.meta.env.BASE_URL}${lang === "en" ? "portfolio-en.pdf" : "portfolio-ko.pdf"}`;
+  const portfolioDownloadName = lang === "en" ? "Dylan-Islom-Portfolio-English.pdf" : "Dylan-Islom-Portfolio-Korean.pdf";
   const portfolioDemos: PortfolioDemo[] = [
     {
       id: "ask-dylan-ai",
@@ -251,6 +253,14 @@ export default function App() {
                     className="flex items-center gap-2 border-white/30 hover:bg-white/10 hover:border-white transition-all group/cv"
                   >
                     <ICONS.Download size={18} className="group-hover/cv:-translate-y-1 transition-transform text-white" /> {t.hero.ctaCv}
+                  </Button>
+                  <Button
+                    variant="outline"
+                    href={portfolioDownloadHref}
+                    download={portfolioDownloadName}
+                    className="flex items-center gap-2 border-white/30 hover:bg-white/10 hover:border-white transition-all group/pf"
+                  >
+                    <ICONS.Download size={18} className="group-hover/pf:-translate-y-1 transition-transform text-white" /> {t.hero.ctaPortfolio}
                   </Button>
                 </div>
               </motion.div>
