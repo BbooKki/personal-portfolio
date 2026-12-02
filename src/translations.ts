@@ -8,7 +8,7 @@ export const translations = {
       contact: "Contact Me"
     },
     hero: {
-      location: "Open to new roles in Seoul",
+      location: "Open to new opportunities",
       title: "Web, mobile and AI products for real users.",
       subtitle: "Hi, I'm Dylan Islom, a frontend engineer for web and mobile. I build public healthcare apps and admin systems, connect BLE devices, and work with agentic AI tools.",
       ctaProjects: "View Projects",
@@ -102,7 +102,7 @@ export const translations = {
       contact: "문의하기"
     },
     hero: {
-      location: "서울에서 새로운 도전을 준비 중입니다",
+      location: "새로운 기회를 기다리고 있습니다",
       title: "실제 사용자를 위한 웹·앱·AI 서비스를 만듭니다.",
       subtitle: "안녕하세요, 딜란(Islom)입니다. 웹·앱 프론트엔드 개발자로 공공 헬스케어 앱과 관리자 시스템을 만들고, BLE 기기 연동과 에이전틱 AI 도구를 다룹니다.",
       ctaProjects: "프로젝트 보기",
